@@ -29,6 +29,16 @@ export const friends = [
     links: {
       youtube: "https://youtube.com/@crfive5?si=0MJ1wuqNtcLF41lY"
     }
+  },
+  {
+    name: "Kjuchis del molle",
+    img: "assets/img/amigos/kjuchis_del_molle.jpg",
+    links: {
+      instagram: "https://www.instagram.com/kjuchisdelmolle?stkn=cjB0ZTBtb3piMDFq",
+      youtube: "https://youtube.com/@kjuchisdelmolle?si=QGTdWdV4EGDDvdhk",
+      facebook: "https://www.facebook.com/share/1GXDgfnNWh/",
+      tiktok: "tiktok.com/@kjuchisdelmolle"
+    }
   }
 ];
 
