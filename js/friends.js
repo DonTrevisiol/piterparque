@@ -37,7 +37,7 @@ export const friends = [
       instagram: "https://www.instagram.com/kjuchisdelmolle?stkn=cjB0ZTBtb3piMDFq",
       youtube: "https://youtube.com/@kjuchisdelmolle?si=QGTdWdV4EGDDvdhk",
       facebook: "https://www.facebook.com/share/1GXDgfnNWh/",
-      tiktok: "tiktok.com/@kjuchisdelmolle"
+      tiktok: "https://www.tiktok.com/@kjuchisdelmolle?_r=1&_t=ZS-9CARYxseaFL"
     }
   }
 ];
